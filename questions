@@ -1,0 +1,44 @@
+//1.  write a js code to print tha fibanocci series for a given number
+// input : 8
+// output:0  1   1    2   3   5   8   13
+
+
+//2.  write a js code to print the number of digit in a number
+// input: 2945
+// output : no:of digit=4
+
+
+//3. Grade system: 
+
+        // Input a score (0-100)
+
+        // Print grade:
+
+        // A: 90+
+
+        // B: 80–89
+
+        // C: 70–79
+
+        // D: 60–69
+
+        // F: below 60
+
+
+
+//4. Find the sum of all even numbers between 1 and 100.
+
+
+//5. Write a program to find given number is armstrong or not
+input:153
+output:armstrong number
+input:221
+output:not an armstrong number
+input:1634
+output:armstrong number
+
+
+   *
+  ***
+ *****
+ 
